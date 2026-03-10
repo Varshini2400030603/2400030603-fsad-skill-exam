@@ -1,0 +1,13 @@
+package com.klef;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class FsadskillexamApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(FsadskillexamApplication.class, args);
+	}
+
+}
